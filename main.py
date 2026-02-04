@@ -1,9 +1,10 @@
 import datetime
 from application.salary import calculate_salary
-from application.BD.people import get_employees
+from application.accounting_db.people import get_employees
 
-print(f'Отрабатывает модуль: " {__name__} ". Текущее время: {datetime.datetime.date(datetime.datetime.now())}')
+
 
 if __name__ == '__main__':
+    print(f'Отрабатывает модуль: " {__name__} ". Текущее время: {datetime.datetime.date(datetime.datetime.now())}\n')
     calculate_salary()
     get_employees()
